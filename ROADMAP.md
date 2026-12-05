@@ -37,6 +37,10 @@ AI-assisted video production is planned so the lessons can be finished carefully
 - [ ] Open the member community as a small, supportive social space (feeds, profiles, and ways for members to encourage each other)
 - [ ] Add Grok Bot helpers that guide conversations, help members, and help keep the community running, clearly labeled as bots
 
+## Member reminders and texting
+
+- [ ] Send members reminders, support messages, and calendar invites by text, through a proper texting service, with opt-in at signup and an easy way to reply STOP
+
 ## Mobile app
 
 - [ ] Plan and build a mobile app so members can take courses and take part in the community from their phones
