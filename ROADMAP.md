@@ -41,6 +41,12 @@ AI-assisted video production is planned so the lessons can be finished carefully
 
 - [ ] Send members reminders, support messages, and calendar invites by text, through a proper texting service, with opt-in at signup and an easy way to reply STOP
 
+## Worldwide access and languages
+
+- [ ] Accept members and payments from other countries, with local currency and the required sales taxes handled
+- [ ] Offer the site and courses in multiple languages, including subtitles or dubbing for course videos
+- [ ] Auto-translate community posts and messages into each reader's preferred language
+
 ## Mobile app
 
 - [ ] Plan and build a mobile app so members can take courses and take part in the community from their phones
